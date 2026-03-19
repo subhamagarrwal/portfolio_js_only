@@ -1,0 +1,1 @@
+trying to recreate portfolio using only js, html and maybe only tailwind css for convenience. 
